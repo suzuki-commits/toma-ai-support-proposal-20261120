@@ -1387,6 +1387,14 @@
         }
       }
     </style>
+  <style id="comix-responsive-fix">
+      @media(max-width:640px){#roi table,#roi table :is(caption,tbody,tr,th,td){display:block;width:100%!important;min-width:0!important;box-sizing:border-box;white-space:normal!important;text-align:left;border:0}
+      #roi table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid #cfdae4;border-radius:10px;margin:0 0 12px;overflow:hidden}
+      #roi table th{grid-column:1/-1;padding:8px 14px;background:#eaf2f8;color:#072c4b}
+      #roi table td{padding:10px 14px;line-height:1.55}
+      #roi table td.n{padding-left:0;align-self:center;white-space:nowrap!important;font-size:15px;color:#174865}
+      }
+    </style>
   </head>
   <body>
     <nav class="toc" aria-label="目次">
